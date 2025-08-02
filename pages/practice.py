@@ -35,7 +35,7 @@ if pdf_file:
     with col2:
         tab1, tab2 = st.tabs(["💬 Chat", "🧪 Quiz" ])
         # Reuse bytes for text extraction
-        pdf_text = extract_pdf_text(io.BytesIO(file_bytes))
+        pdf_text = extract_pdf_text(file_bytes)
         with tab1:
             run_chatbot(pdf_context=pdf_text)
         with tab2:
